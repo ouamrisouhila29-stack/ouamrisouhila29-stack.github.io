@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Souhila Ouamri portfolio</title>
-<meta name="claude:search" content="Portfolio personnel d'une étudiante en Master d'intelligence artificielle et développeuse mobile Flutter. On y parcourt ses projets (application de suivi de l'ictère néonatal basée sur la courbe de Bhutani, base de données Oracle), ses compétences, son parcours, ses langues et ses coordonnées. Fond encre violet foncé avec accents lavande et une illustration de téléphone, style site CV de développeuse.">
+<meta name="claude:search" content="Portfolio personnel d'une étudiante en Master d'intelligence artificielle et développeuse mobile Flutter. On y parcourt ses projets (application de suivi de l'ictère néonatal basée sur la courbe de Bhutani, base de données Oracle, applications Java, site web), ses compétences, son parcours, ses langues et ses coordonnées. Fond encre violet foncé avec accents lavande et une illustration de téléphone, style site CV de développeuse.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -152,6 +152,7 @@ nav .scroll a:hover{color:#fff}
 <li>Backend Supabase : migrations SQL, sécurité au niveau des lignes (RLS) et journal d'audit.</li>
 <li>Partage sécurisé par QR code avec liens profonds <code>neotrack://</code> et protection anti-capture d'écran (<code>FLAG_SECURE</code>, Kotlin).</li>
 <li>Seuils de photothérapie validés par rapport aux recommandations françaises et de l'AAP, avec des cas de test couvrant les cinq issues.</li>
+<li>Résolution des erreurs de build Flutter (compatibilité Gradle / Java) et documentation du code source en Markdown.</li>
 <li>Étude entrepreneuriale : mise sur le marché, tarification, compte de résultat, certification médicale, SWOT, PESTEL et Business Model Canvas.</li>
 <li>Dépôt de brevet en cours auprès de l'INAPI, recherche d'antériorité comprise.</li>
 </ul>
@@ -168,6 +169,24 @@ nav .scroll a:hover{color:#fff}
 <h3>Ontologie du port maritime</h3>
 <p>Modélisation d'un système de gestion d'un port maritime sous forme d'ontologie avec Protégé : concepts, relations et règles du domaine.</p>
 <div class="chips"><span>Protégé</span><span>Ontologies</span><span>Représentation des connaissances</span></div>
+</article>
+<article class="proj">
+<span class="tag">Java</span>
+<h3>Messagerie par sockets</h3>
+<p>Application de chat client / serveur en Java : les messages circulent entre plusieurs clients via des sockets réseau.</p>
+<div class="chips"><span>Java</span><span>Sockets</span><span>Client / serveur</span></div>
+</article>
+<article class="proj">
+<span class="tag">Java</span>
+<h3>Application calendrier</h3>
+<p>Application de bureau en Java pour gérer un agenda et ses événements.</p>
+<div class="chips"><span>Java</span><span>Application de bureau</span></div>
+</article>
+<article class="proj">
+<span class="tag">Web</span>
+<h3>Site immobilier</h3>
+<p>Site web d'annonces immobilières : consultation et présentation des biens.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
 </article>
 <article class="proj">
 <span class="tag">Projet personnel</span>
@@ -214,17 +233,21 @@ nav .scroll a:hover{color:#fff}
 #contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
 #contact p{font-size:18px;margin:0;max-width:30em}
 .links{display:grid;gap:12px}
-.links a{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:2px solid #1c1b2e;text-decoration:none;font-weight:700;font-size:18px}
-.links small{font-weight:500;font-size:15px;overflow-wrap:anywhere}
+.links a{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:16px;background:#1c1b2e;color:#fff;text-decoration:none;font-weight:700;font-size:18px;transition:transform .15s,background .15s}
+.links a:hover{background:#8b6cff;transform:translateX(4px)}
+.links a span{flex:1;display:grid}
+.links small{font-weight:500;font-size:15px;color:#c9c3f0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.links a:hover small{color:#fff}
+.links b{font-size:22px}
 @media(max-width:820px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{text-align:center;color:var(--mute);font-size:14px}
 </style>
 <section id="contact" class="band"><div class="wrap">
 <div><h2>Travaillons ensemble</h2><p>Ouverte aux stages, aux projets en IA et en développement mobile, et aux opportunités à l'international.</p></div>
 <div class="links">
-<a href="mailto:ouamrisouhila29@gmail.com">E-mail <small>ouamrisouhila29@gmail.com</small></a>
-<a href="https://www.linkedin.com/in/souhila-o-5a44ab330/">LinkedIn <small>linkedin.com/in/souhila-o-5a44ab330</small></a>
-<a href="https://github.com/ouamrisouhila29-stack">GitHub <small>github.com/ouamrisouhila29-stack</small></a>
+<a href="mailto:ouamrisouhila29@gmail.com"><span>E-mail<small>ouamrisouhila29@gmail.com</small></span><b aria-hidden="true">→</b></a>
+<a href="https://www.linkedin.com/in/souhila-o-5a44ab330/" target="_blank" rel="noopener"><span>LinkedIn<small>linkedin.com/in/souhila-o-5a44ab330</small></span><b aria-hidden="true">↗</b></a>
+<a href="https://github.com/ouamrisouhila29-stack" target="_blank" rel="noopener"><span>GitHub<small>github.com/ouamrisouhila29-stack</small></span><b aria-hidden="true">↗</b></a>
 </div>
 </div></section>
 <footer class="band" style="padding-block:24px">© 2026 Souhila Ouamri</footer>
@@ -232,8 +255,9 @@ footer{text-align:center;color:var(--mute);font-size:14px}
 <script>
 {
 const sk=[
-["Mobile",["Flutter & Dart","Interfaces multi-rôles","Canaux natifs Kotlin (Android)","Déploiement Android et iOS"]],
-["Backend & données",["Supabase","PostgreSQL & SQL","Sécurité RLS, audit","Oracle, bases distribuées"]],
+["Langages",["Dart","Java","C++","JavaScript","SQL","Kotlin"]],
+["Mobile & web",["Flutter","Android et iOS","HTML & CSS","Interfaces multi-rôles"]],
+["Backend & données",["Supabase","Firebase","PostgreSQL","MongoDB","Oracle, bases distribuées","Sécurité RLS, audit"]],
 ["Intelligence artificielle",["Machine learning (Master IA)","Méthodes d'optimisation","Ontologies avec Protégé","Représentation des connaissances"]],
 ["Autres",["LaTeX","Étude entrepreneuriale et brevet","Présentation et soutenance","Création de contenu vidéo"]]
 ];
